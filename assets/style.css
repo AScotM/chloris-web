@@ -1,0 +1,22 @@
+/* Chloris Web — SPDX-License-Identifier: GPL-3.0-or-later */
+:root {
+    --bs-body-bg: #0c1511;
+    --bs-body-color: #d3e2d5;
+    --bs-border-color: #273a2d;
+}
+body { background: #0c1511; }
+main { max-width: 1440px; }
+h1 { font-family: Georgia, serif; font-weight: 400; font-size: clamp(2.2rem,4vw,3.8rem); letter-spacing: -.06em; color: #dce8d7; }
+h1 span { color: #9ac97c; }
+.small-label { color: #91aa96; font: 11px/1.5 ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; }
+.garden { border: 1px solid #293b2e; background: #0c1812; border-radius: 8px; overflow: hidden; }
+#garden { width: 100%; display: block; height: auto; aspect-ratio: 2 / 1; background: #0c1812; }
+.garden-controls { padding: .8rem 1rem; border-top: 1px solid #293b2e; background: #111e16; }
+.btn-outline-secondary { --bs-btn-color: #c0d0bf; --bs-btn-border-color: #40594a; --bs-btn-hover-bg: #294337; --bs-btn-hover-border-color: #759b77; --bs-btn-hover-color: #e4efdf; }
+.garden:fullscreen { display: flex; flex-direction: column; justify-content: center; border: 0; border-radius: 0; }
+.garden:fullscreen #garden { width: 100%; height: auto; max-height: calc(100vh - 60px); object-fit: contain; }
+.garden:fullscreen .garden-controls { flex-shrink: 0; }
+@media (max-width: 600px) {
+    .garden-controls { padding: .65rem; }
+    .small-label { font-size: 10px; }
+}
